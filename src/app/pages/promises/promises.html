@@ -1,0 +1,54 @@
+<section class="page promise-page">
+
+  <div class="promise-content">
+
+    <div class="ring-big">
+      💍
+    </div>
+
+    <h1 class="section-title">
+      My Promises To You
+    </h1>
+
+    <p class="section-subtitle">
+      These aren't just birthday words.
+      These are promises I want to carry into our marriage.
+    </p>
+
+    <div class="promise-list">
+
+      @for (promise of promises; track promise; let i = $index) {
+
+        <div class="promise glass">
+
+          <span>
+            {{ i + 1 }}
+          </span>
+
+          <p>
+            {{ promise }}
+          </p>
+
+          <b>❤️</b>
+
+        </div>
+
+      }
+
+    </div>
+
+    <div class="center-button">
+
+      <a
+        routerLink="/future"
+        class="btn">
+
+        See Our Future ✨ →
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>

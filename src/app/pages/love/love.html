@@ -1,0 +1,49 @@
+<section class="page">
+
+  <h1 class="section-title">
+    Reasons I Love You ❤️
+  </h1>
+
+  <p class="section-subtitle">
+    I could write a thousand reasons, but somehow every list
+    would still end with the same answer...
+    <strong>Because you are you.</strong>
+  </p>
+
+  <div class="reason-grid">
+
+    @for (reason of reasons; track reason.title) {
+
+      <div class="reason-card glass">
+
+        <div class="reason-icon">
+          {{ reason.icon }}
+        </div>
+
+        <h2>
+          {{ reason.title }}
+        </h2>
+
+        <p>
+          {{ reason.text }}
+        </p>
+
+      </div>
+
+    }
+
+  </div>
+
+  <div class="center-button">
+
+    <a
+      routerLink="/promises"
+      class="btn">
+
+      Read My Promises 💍 →
+
+    </a>
+
+  </div>
+
+</section>

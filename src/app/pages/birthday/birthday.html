@@ -1,0 +1,140 @@
+<section class="birthday-page">
+
+  <div class="birthday-content">
+
+    <div class="confetti">
+      ✨ ❤️ ✨ 💕 ✨ ❤️ ✨
+    </div>
+
+    <p class="top-text">
+      AUGUST 28
+    </p>
+
+    <h1>
+      Happy Birthday
+      <span>My Beautiful Love ❤️</span>
+    </h1>
+
+    <p class="message">
+
+      Today isn't just another birthday.
+
+      <br><br>
+
+      Today is the birthday of the woman
+      I am going to call my wife.
+
+    </p>
+
+    <div
+      class="gift"
+      [class.open]="showMessage"
+      (click)="openGift()">
+
+      <div class="gift-box">
+        🎁
+      </div>
+
+      <p>
+        Click the gift
+      </p>
+
+    </div>
+
+    @if (showMessage) {
+
+      <div class="final-message fade-up">
+
+        <h2>
+          ❤️ My Birthday Wish For You ❤️
+        </h2>
+
+        <p>
+          My wish for you is simple.
+        </p>
+
+        <p>
+          May you always smile the way you do today and your smile always be as bright as the sun and 
+          your heart always be surrounded by love and happiness and 
+          your life be filled with all the things that bring you joy and 
+          every dream you carry come true.
+        </p>
+
+        <p>
+          And when life gives you difficult days,
+          I hope you always remember that you have me
+          standing beside you through every happy moment,
+          every difficult day, every dream, and every new chapter of our life which 
+          we are going to write together and start together as a family and may be we started
+        </p>
+
+        <p class="big">
+          Because from now on, your happiness is the only one
+          of my favorite things in this world.
+          <br>
+          Happy Birthday, my cutest Rabbit. 🎂
+          May this year bring you everything your heart wishes for.
+        </p>
+
+        <h3>
+          Awww Happy Birthday, My Little Chicky. 🎂❤️
+        </h3>
+
+        <p>
+          This birthday is so special for me and excited even more and waiting from the long back...
+
+          <br><br>
+
+          because it is one of the last birthdays
+          before I get to call you
+          <strong>MY WIFE.</strong>
+        </p>
+
+        <div class="forever">
+
+          💍
+
+          <br><br>
+
+          Forever Yours,
+
+          <br>
+          With all my heart,<br>
+          Your Forever Person ❤️
+          <br>
+
+          <strong>
+            Your Future Husband ❤️
+            <br>
+            Your <br>(whatever you call me that is inside you that or your wish)<br>🫣🫣
+          </strong>
+
+        </div>
+
+      </div>
+
+    }
+
+    <div class="final-links">
+
+      <a
+        routerLink="/"
+        class="btn">
+
+        Start From The Beginning ❤️
+
+      </a>
+
+      <a
+        routerLink="/letter"
+        class="outline-btn">
+
+        Wanna Read My Letter 💌
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>

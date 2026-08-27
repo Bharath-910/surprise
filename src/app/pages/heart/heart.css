@@ -1,0 +1,419 @@
+* {
+  box-sizing: border-box;
+}
+
+.heart-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 50% 0%, #fff0f5 0%, #ffffff 45%, #fff7f9 100%);
+  color: #583843;
+  overflow: hidden;
+  position: relative;
+  padding-bottom: 80px;
+}
+
+.opening,
+.content-card,
+.section,
+.quote-section,
+.missing-section,
+.intentions,
+.final-section,
+.secret-section,
+.birthday-ending {
+  max-width: 850px;
+  margin: auto;
+  padding: 90px 25px;
+}
+
+.opening {
+  min-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.opening-heart,
+.large-icon,
+.cake,
+.ring,
+.sparkle {
+  font-size: 70px;
+  animation: heartbeat 2s infinite ease-in-out;
+}
+
+.eyebrow,
+.section-label,
+.number {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: #ad6379;
+  font-size: 13px;
+}
+
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #7e2341;
+  font-size: clamp(45px, 8vw, 80px);
+  line-height: 1.08;
+  margin: 20px 0;
+}
+
+h1 span {
+  display: block;
+  color: #b62f59;
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #8d2948;
+  font-size: clamp(30px, 5vw, 42px);
+  line-height: 1.25;
+}
+
+h2 span {
+  color: #b45a74;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.9;
+}
+
+.opening-text {
+  max-width: 650px;
+  font-size: 20px;
+}
+
+.scroll-down {
+  margin-top: 55px;
+  color: #a16a78;
+  font-size: 25px;
+  animation: bounce 2s infinite;
+}
+
+.scroll-down span {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-top: 8px;
+}
+
+.content-card {
+  background: rgba(255, 255, 255, .82);
+  border-radius: 35px;
+  box-shadow: 0 25px 70px rgba(120, 35, 65, .12);
+  margin-bottom: 50px;
+}
+
+.content-card p {
+  margin: 28px 0;
+}
+
+.dramatic-line,
+.home-line,
+.special-line {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #902646;
+  font-size: 25px;
+  margin: 55px 0 !important;
+}
+
+.home-line {
+  font-size: 32px;
+}
+
+.section {
+  text-align: center;
+}
+
+.section p {
+  max-width: 720px;
+  margin: 25px auto;
+}
+
+blockquote {
+  max-width: 700px;
+  margin: 50px auto;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-style: italic;
+  line-height: 1.6;
+  color: #8f2948;
+}
+
+.soft-card {
+  background: #fff0f4;
+  border-radius: 35px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.quote-section {
+  text-align: center;
+  background: linear-gradient(180deg, #fff8fa, #fff0f4);
+  border-radius: 40px;
+  margin: 50px auto;
+}
+
+.therapist-text {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 26px;
+  line-height: 1.7;
+}
+
+.missing-section {
+  text-align: center;
+  background: #fff4f7;
+  border-radius: 40px;
+  margin: 50px auto;
+}
+
+.italic {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  color: #9b6876;
+}
+
+.everything p {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #8d2948;
+  font-size: 30px;
+  line-height: 1.8;
+}
+
+.three-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.three-lines span {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 25px;
+  color: #922646;
+}
+
+.intentions {
+  text-align: center;
+}
+
+.promise {
+  max-width: 700px;
+  margin: 15px auto;
+  padding: 20px 25px;
+  background: white;
+  border-radius: 18px;
+  text-align: left;
+  font-size: 17px;
+  box-shadow: 0 10px 30px rgba(120, 35, 65, .08);
+  transition: transform .3s ease;
+}
+
+.promise:hover {
+  transform: translateX(7px);
+}
+
+.final-section {
+  text-align: center;
+}
+
+.final-section h2 {
+  font-size: 40px;
+}
+
+.secret-section {
+  text-align: center;
+  background: #fff1f5;
+  border-radius: 40px;
+  margin: 50px auto;
+}
+
+.secret-section p {
+  max-width: 680px;
+  margin: 24px auto;
+}
+
+.birthday-ending {
+  min-height: 95vh;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at center, #ffe8f0, #fff7f9);
+  border-radius: 45px;
+  margin-top: 70px;
+}
+
+.birthday-ending h1 {
+  font-size: clamp(45px, 8vw, 78px);
+}
+
+.birthday-ending p {
+  max-width: 680px;
+}
+
+.final-love {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 31px !important;
+  color: #922646;
+  margin: 45px auto !important;
+}
+
+.forever {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  line-height: 1.8;
+  color: #8d2948;
+}
+
+.button-area {
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.birthday-button {
+  display: inline-block;
+  padding: 17px 32px;
+  border-radius: 50px;
+  background: #a82d52;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 15px 35px rgba(120, 30, 60, .25);
+  transition: all .3s ease;
+}
+
+.birthday-button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(120, 30, 60, .35);
+}
+
+
+/* Floating hearts */
+
+.floating-heart {
+  position: absolute;
+  color: rgba(190, 50, 90, .10);
+  font-size: 80px;
+  pointer-events: none;
+  animation: float 7s infinite ease-in-out;
+}
+
+.heart-1 {
+  top: 10%;
+  left: 5%;
+}
+
+.heart-2 {
+  top: 35%;
+  right: 5%;
+  animation-delay: 2s;
+}
+
+.heart-3 {
+  top: 65%;
+  left: 3%;
+  animation-delay: 4s;
+}
+
+.heart-4 {
+  bottom: 8%;
+  right: 8%;
+  animation-delay: 1s;
+}
+
+
+/* Animations */
+
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.12);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-25px) rotate(8deg);
+  }
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+  .opening,
+  .content-card,
+  .section,
+  .quote-section,
+  .missing-section,
+  .intentions,
+  .final-section,
+  .secret-section,
+  .birthday-ending {
+    padding: 65px 20px;
+  }
+
+  p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  h2 {
+    font-size: 29px;
+  }
+
+  blockquote {
+    font-size: 22px;
+  }
+
+  .dramatic-line,
+  .special-line {
+    font-size: 22px !important;
+  }
+
+  .home-line {
+    font-size: 27px;
+  }
+
+  .therapist-text {
+    font-size: 22px;
+  }
+
+  .everything p {
+    font-size: 24px;
+  }
+
+  .final-love {
+    font-size: 26px !important;
+  }
+
+  .floating-heart {
+    font-size: 50px;
+  }
+}

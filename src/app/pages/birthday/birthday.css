@@ -1,0 +1,170 @@
+.birthday-page {
+  min-height: calc(100vh - 72px);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 60px 20px;
+
+  background:
+    radial-gradient(
+      circle at center,
+      #fff,
+      #ffeef3 50%,
+      #f6d2dc
+    );
+}
+
+.birthday-content {
+  max-width: 900px;
+}
+
+.confetti {
+  font-size: 25px;
+
+  letter-spacing: 15px;
+}
+
+.top-text {
+  color: #a42a4f;
+
+  letter-spacing: 5px;
+
+  font-size: 13px;
+
+  font-weight: bold;
+}
+
+.birthday-page h1 {
+  font-size: clamp(45px, 8vw, 90px);
+
+  line-height: 1;
+
+  color: #7f2140;
+
+  margin: 25px 0;
+}
+
+.birthday-page h1 span {
+  display: block;
+
+  color: #c52859;
+}
+
+.message {
+  max-width: 650px;
+
+  margin: auto;
+
+  font-size: 19px;
+
+  line-height: 1.8;
+
+  color: #70515d;
+}
+
+.gift {
+  margin: 45px auto;
+
+  cursor: pointer;
+
+  display: inline-block;
+}
+
+.gift-box {
+  font-size: 110px;
+
+  transition: .5s;
+
+  animation: float 2.5s infinite;
+}
+
+.gift:hover .gift-box {
+  transform: scale(1.2) rotate(-5deg);
+}
+
+.gift p {
+  color: #9b3656;
+
+  font-weight: bold;
+}
+
+.final-message {
+  margin: 30px auto;
+
+  padding: 40px;
+
+  max-width: 700px;
+
+  border-radius: 30px;
+
+  background: rgba(255,255,255,.85);
+
+  box-shadow:
+    0 25px 70px rgba(100,40,60,.15);
+}
+
+.final-message h2 {
+  color: #a3244b;
+}
+
+.final-message p {
+  line-height: 1.8;
+
+  color: #654651;
+}
+
+.final-message .big {
+  font-family: 'Playfair Display';
+
+  font-size: 22px;
+
+  color: #9c264b;
+}
+
+.final-message h3 {
+  color: #b12850;
+
+  font-size: 28px;
+}
+
+.forever {
+  margin-top: 30px;
+
+  color: #922646;
+
+  font-family: 'Playfair Display';
+
+  font-size: 22px;
+}
+
+.final-links {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 15px;
+
+  flex-wrap: wrap;
+
+  margin-top: 35px;
+}
+
+.outline-btn {
+  padding: 13px 25px;
+
+  border: 1px solid #bd5877;
+
+  color: #a1284d;
+
+  border-radius: 50px;
+
+  text-decoration: none;
+
+  font-weight: 700;
+}

@@ -1,0 +1,75 @@
+.promise-content {
+  max-width: 850px;
+
+  margin: auto;
+}
+
+.ring-big {
+  text-align: center;
+
+  font-size: 65px;
+
+  animation: pulse 2s infinite;
+}
+
+.promise-list {
+  display: grid;
+
+  gap: 15px;
+}
+
+.promise {
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 18px 22px;
+
+  border-radius: 18px;
+
+  transition: .3s;
+}
+
+.promise:hover {
+  transform: translateX(8px);
+}
+
+.promise span {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #f8dce5;
+
+  color: #9a284a;
+
+  font-weight: bold;
+}
+
+.promise p {
+  flex: 1;
+
+  margin: 0;
+
+  color: #654651;
+}
+
+.promise b {
+  font-size: 18px;
+}
+
+.center-button {
+  text-align: center;
+
+  margin-top: 45px;
+}

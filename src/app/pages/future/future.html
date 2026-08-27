@@ -1,0 +1,61 @@
+<section class="page">
+
+  <h1 class="section-title">
+    Our Favorite Future ✨
+  </h1>
+
+  <p class="section-subtitle">
+    I don't dream only about a wedding day.
+    I dream about all the ordinary days that come after it.
+  </p>
+
+  <div class="future-grid">
+
+    @for (dream of dreams; track dream.title) {
+
+      <div class="future-card">
+
+        <div class="dream-icon">
+          {{ dream.icon }}
+        </div>
+
+        <h2>
+          {{ dream.title }}
+        </h2>
+
+        <p>
+          {{ dream.text }}
+        </p>
+
+      </div>
+
+    }
+
+  </div>
+
+  <div class="future-quote">
+
+    <p>
+      “The best part of my future isn't where we'll go...
+      it's that you'll be there.”
+    </p>
+
+    <span>
+      — Your Future Husband ❤️
+    </span>
+
+  </div>
+
+  <div class="center-button">
+
+    <a
+      routerLink="/letter"
+      class="btn">
+
+      Read My Letter ❤️ →
+
+    </a>
+
+  </div>
+
+</section>
