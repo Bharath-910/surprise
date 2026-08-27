@@ -1,0 +1,11 @@
+{
+  "routes": {
+    "/surprise": {},
+    "/surprise/birthday": {},
+    "/surprise/future": {},
+    "/surprise/heart": {},
+    "/surprise/letter": {},
+    "/surprise/love": {},
+    "/surprise/promises": {}
+  }
+}
